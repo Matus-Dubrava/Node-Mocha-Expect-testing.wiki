@@ -12,3 +12,10 @@ for automatic testing using `nodemon`
 
     nodemon --exec 'npm test'
  
+or, add 
+
+    "test-watch": "nodemon --exec 'npm test'"
+
+to `scripts` property inside of `package.json` and issue 
+
+    npm run test-watch 
