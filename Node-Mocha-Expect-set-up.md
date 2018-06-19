@@ -10,5 +10,5 @@ run test using `npm test`
 
 for automatic testing using `nodemon`
 
-    `nodemon --exec 'npm test'`
+    nodemon --exec 'npm test'
  
